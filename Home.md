@@ -14,7 +14,7 @@ On this wiki page, you will be able to find all things related to JAC's Professo
 **Andrew Sutton:**
 - [Andrew's GitHub Account](https://github.com/errorless-stone)
 - Email: asutton4@una.edu
-- Interests: 
+- Interests: Video Games, PC Building, Graphic Novels, Cryptozoology 
 
 **Connor Brown:**
 - [Connor's GitHub Account](https://github.com/connorlbrown)
