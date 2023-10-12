@@ -22,3 +22,9 @@ On this wiki page, you will be able to find all things related to JAC's Professo
 
 ***
 **Team Members Enneagrams**
+
+***
+
+**Team Processes**
+- Communication: JAC team members will communicate with one other through Snapchat as well as in person during meetings.
+- Meetings: JAC will meet and work on our project during the normal times for Dr.Cumbie's CIS-486 class (Tuesdays & Thursdays 12:30 - 1:45)
