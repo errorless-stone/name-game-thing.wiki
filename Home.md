@@ -18,7 +18,7 @@ On this wiki page, you will be able to find all things related to JAC's Professo
 **Connor Brown:**
 - [Connor's GitHub Account](https://github.com/connorlbrown)
 - Email: cbrown30@una.edu
-- Interests: 
+- Interests: Video Games, Golf, College sports, Music
 
 ***
 **Team Members Enneagrams**
