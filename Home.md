@@ -35,3 +35,9 @@ On this wiki page, you will be able to find all things related to JAC's Professo
 ***
 
 **Team Brainstorming**
+- 
+
+***
+
+**Team Resources**
+- Resources used for this project will be added to this section as we discover them.
