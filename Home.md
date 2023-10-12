@@ -35,7 +35,7 @@ On this wiki page, you will be able to find all things related to JAC's Professo
 ***
 
 **Team Brainstorming**
-- adsad
+- Ideas for this project will be added to this section as we think of them.
 
 ***
 
