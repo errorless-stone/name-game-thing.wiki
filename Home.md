@@ -5,6 +5,7 @@ On this wiki page, you will be able to find all things related to JAC's Professo
 **Team Name:** JAC (Jaiden, Andrew, Connor)
 
 **Team Members:**
+
 **Jaiden Garner:**
 - [Jaiden's GitHub Account](https://github.com/Garner-Jaiden)
 - Email: jgarner6@una.edu
