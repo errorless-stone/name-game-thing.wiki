@@ -1,1 +1,18 @@
-Welcome to the name-game-thing wiki!
+# Welcome to the Professor Name Game Wiki!
+On this wiki page, you will be able to find all things related to JAC's Professor Name Game.
+## Team Information
+
+### Team Name: JAC (Jaiden, Andrew, Connor)
+
+### Team Members:
+**Jaiden Garner:**
+- [Jaiden's GitHub Account](https://github.com/Garner-Jaiden)
+- Email: jgarner6@una.edu
+
+**Andrew Sutton:**
+- [Andrew's GitHub Account](https://github.com/errorless-stone)
+- Email: asutton4@una.edu
+
+**Connor Brown:**
+- [Connor's GitHub Account](https://github.com/connorlbrown)
+- Email: cbrown30@una.edu
