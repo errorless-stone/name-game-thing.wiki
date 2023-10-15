@@ -24,7 +24,7 @@ On this wiki page, you will be able to find all things related to JAC's Professo
 ***
 **Team Members Enneagrams**
 - Jaiden's Enneagram: Type 2 Wing 1
-- Andrew's Enneagram:
+- Andrew's Enneagram: Type 9
 - Connor's Enneagram: Type 8
 ***
 
