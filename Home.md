@@ -35,7 +35,11 @@ On this wiki page, you will be able to find all things related to JAC's Professo
 ***
 
 **Team Brainstorming**
-- Ideas for this project will be added to this section as we think of them.
+- _SPRINT 01 Ideas_
+- The CSIS Professor Name game will be divided into three levels. As you go up in levels the questions will get harder
+- Level One will be the easiest (Names of Professors)
+- Level Two will consist of what the professors do for the CSIS department (Classes they teach, Who is the department head, etc...)
+- Level Three will be the hardest of the three levels. This level will consist of random facts about the professors 
 
 ***
 
