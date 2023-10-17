@@ -40,4 +40,5 @@ On this wiki page, you will be able to find all things related to JAC's Professo
 ***
 
 **Team Resources**
-- Resources used for this project will be added to this section as we discover them.
+
+[Sprint 1.02 Standup Meeting Gist](https://gist.github.com/ConnorLBrown/096910bff6d55c2f7372b640332bbbde)
