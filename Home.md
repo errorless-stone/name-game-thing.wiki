@@ -39,7 +39,11 @@ On this wiki page, you will be able to find all things related to JAC's Professo
 - The CSIS Professor Name game will be divided into three levels. As you go up in levels the questions will get harder
 - Level One will be the easiest (Names of Professors)
 - Level Two will consist of what the professors do for the CSIS department (Classes they teach, Who is the department head, etc...)
-- Level Three will be the hardest of the three levels. This level will consist of random facts about the professors 
+- Level Three will be the hardest of the three levels. This level will consist of random facts about the professors
+- 17 total employees in the CSIS Department [Link to UNA Employee Directory](https://www.una.edu/directory/#/)
+- Drag and Drop system that will show pictures of the professors at the top and the answers at the bottom (Answers dragged to Pictures)
+- If the user gets it correct then the answer and picture will fade away and a new answer and picture will appear. 
+- 3x3 or 4x4 grid?
 
 ***
 
