@@ -54,3 +54,5 @@ On this wiki page, you will be able to find all things related to JAC's Professo
 - [Sprint 1.03 Review](https://gist.github.com/ConnorLBrown/e837e669e81b69cec5ced9411d9c1a8f)
 
 - [OAuth 2.0 Link](https://oauth.net/2/)
+
+- [Drag and Drop from Dev Lab Charlie](https://github.com/Garner-Jaiden/dev_lab_charlie/blob/main/scripts/script.js)
