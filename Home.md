@@ -44,6 +44,11 @@ On this wiki page, you will be able to find all things related to JAC's Professo
 - Drag and Drop system that will show pictures of the professors at the top and the answers at the bottom (Answers dragged to Pictures)
 - If the user gets it correct then the answer and picture will fade away and a new answer and picture will appear. 
 - 3x3 or 4x4 grid?
+- _SPRINT 02 Ideas_
+- Moving away from drag and drop and planning on using buttons (SPRINT 99???)
+- Moving away from using 3 pictures to 1 picture with multiple choice.
+- How do we move from level to level?
+- 
 
 ***
 
