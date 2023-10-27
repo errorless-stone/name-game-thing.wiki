@@ -9,4 +9,8 @@
 
 
 
+# SPRINT 02 Screenshots
+## our kanban board ![image](https://user-images.githubusercontent.com/122556149/278689488-6e7f35da-f973-4592-8697-0d50199c6e13.png)
+
+
 
