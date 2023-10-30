@@ -62,4 +62,4 @@ On this wiki page, you will be able to find all things related to JAC's Professo
 
 - [Drag and Drop from Dev Lab Charlie](https://github.com/Garner-Jaiden/dev_lab_charlie/blob/main/scripts/script.js)
 
-- [Potential Kanban Board?](https://una611448.monday.com/boards/5366425223/views/118333710)
+- [Kanban Board](https://view.monday.com/5366425223-3fe384f79e21fe89fa338e56d348e842?r=use1)
