@@ -63,3 +63,5 @@ On this wiki page, you will be able to find all things related to JAC's Professo
 - [Drag and Drop from Dev Lab Charlie](https://github.com/Garner-Jaiden/dev_lab_charlie/blob/main/scripts/script.js)
 
 - [Kanban Board](https://view.monday.com/5366425223-3fe384f79e21fe89fa338e56d348e842?r=use1)
+
+- [sprint 2.02 Standup Meeting gist](https://gist.github.com/ConnorLBrown/446c6b98f5db829fd11570b979eae685)
