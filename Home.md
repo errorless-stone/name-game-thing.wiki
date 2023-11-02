@@ -1,4 +1,4 @@
-# Welcome to the Professor Name Game Wiki!
+[Sprint 2 Demo](https://gist.github.com/ConnorLBrown/db68bd2f16a660eb58a4097415d30f93)# Welcome to the Professor Name Game Wiki!
 On this wiki page, you will be able to find all things related to JAC's Professor Name Game.
 ## Team Information
 
