@@ -47,7 +47,8 @@ On this wiki page, you will be able to find all things related to JAC's Professo
 - _SPRINT 02 Ideas_
 - Moving away from drag and drop and planning on using buttons (SPRINT 99???)
 - Moving away from using 3 pictures to 1 picture with multiple choice.
-- How do we move from level to level?
+- How do we move from level to level? (Multiple EJS files?)
+- Managed to get button functionality for the multiple choices. Need them to randomize the image and show if it was correct or incorrect
 - 
 
 ***
