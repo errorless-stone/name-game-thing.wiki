@@ -66,3 +66,5 @@ On this wiki page, you will be able to find all things related to JAC's Professo
 - [Kanban Board](https://view.monday.com/5366425223-3fe384f79e21fe89fa338e56d348e842?r=use1)
 
 - [sprint 2.02 Standup Meeting gist](https://gist.github.com/ConnorLBrown/446c6b98f5db829fd11570b979eae685)
+
+- [React Timer Tutorial/Setup](https://react.dev/learn/add-react-to-an-existing-project#using-react-for-a-part-of-your-existing-page)
