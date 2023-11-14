@@ -68,3 +68,5 @@ On this wiki page, you will be able to find all things related to JAC's Professo
 - [sprint 2.02 Standup Meeting gist](https://gist.github.com/ConnorLBrown/446c6b98f5db829fd11570b979eae685)
 
 - [React Timer Tutorial/Setup](https://react.dev/learn/add-react-to-an-existing-project#using-react-for-a-part-of-your-existing-page)
+
+- [Possible Score Tracker](https://developer.mozilla.org/en-US/docs/Games/Tutorials/2D_Breakout_game_pure_JavaScript/Track_the_score_and_win)
