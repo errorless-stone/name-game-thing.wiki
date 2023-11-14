@@ -70,3 +70,5 @@ On this wiki page, you will be able to find all things related to JAC's Professo
 - [React Timer Tutorial/Setup](https://react.dev/learn/add-react-to-an-existing-project#using-react-for-a-part-of-your-existing-page)
 
 - [Possible Score Tracker](https://developer.mozilla.org/en-US/docs/Games/Tutorials/2D_Breakout_game_pure_JavaScript/Track_the_score_and_win)
+
+- [Sprint 3 Standup](https://gist.github.com/ConnorLBrown/705e2201076affcbfaea5bc4e0cf3b4e)
